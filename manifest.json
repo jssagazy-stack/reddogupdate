@@ -106,11 +106,11 @@
       "notes": "잡템 정리 개선: 무게로 창고 갈 때만 상점 방문 / 상점 거래 거부(카오틱 등) 시 화전민 잡화상에서 판매 / 맡긴 뒤에도 무거우면 남은 판매품 창고 보관 / 판매·보관·삭제 품목 추가 / NPC 클릭 전 커서 확인 강화"
     },
     "dokkaebi": {
-      "version": "2026.11.29.4",
+      "version": "2026.11.29.5",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.11.29.4/_delta_dokkaebi.zip",
-      "sha256": "f2d198b3ca003cc0403515b41b03089b440112afaf31e73f2f5d4821fb32f405",
-      "notes": "거래소 판매 창 이름 못 읽으면 칸 넓혀 다시 읽음(흑암 단도) - 로컬 실측"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.11.29.5/_delta_dokkaebi.zip",
+      "sha256": "2541c1e49063b1472e67311f1e1714b04828c0164d53b3edf51c9056dac38448",
+      "notes": "멤버십이면 일일 5개 모두 즉시 완료, 받아 둔 필수 셋도 낙화→비경→명상 순서 처리 - 로컬 실측"
     }
   }
 }
