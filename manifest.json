@@ -49,13 +49,6 @@
       "sha256": "1846fcd4375255e5543da7c0664721b7446bfd72f23d4047b0ed7c5bee856ca8",
       "notes": "🔑 라이선스 연장 버튼 추가(새 키를 넣으면 남은 기간 뒤에 이어서 연장) · 만료 3일 전 빨간색 안내 · 만료 후에도 새 키 입력만으로 연장"
     },
-    "REDDOG_npc_search": {
-      "version": "2026.10.04.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_npc_search-2026.10.04.1/_delta_REDDOG_npc_search.zip",
-      "sha256": "3a85cb063115b609e68f244fc09b5ae924517dffdf2afad5cd0d21be6f1f0f58",
-      "notes": "🔑 라이선스 연장 버튼 추가(새 키를 넣으면 남은 기간 뒤에 이어서 연장) · 만료 3일 전 빨간색 안내 · 만료 후에도 새 키 입력만으로 연장"
-    },
     "REDDOG_vending": {
       "version": "2026.10.04.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.05.2/_delta_dokkaebi.zip",
       "sha256": "f5b628cca84d943c99be981d91e2d78b3a0fb3d0d0a171d734c0e9a2ce9ac5fd",
       "notes": "전투력 확인 2차 - 최근 버린 높은 후보 6개 중 하나와 5% 안이면 확정(빨리 오르는 계정·사이 오독 대응), 현황판 '확인 중 N' 표시 - 로컬 실측"
+    },
+    "REDDOG_npc_search": {
+      "version": "2026.12.06.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_npc_search-2026.12.06.1/_delta_REDDOG_npc_search.zip",
+      "sha256": "679b4a537ec7c370c6adc0221577139bd3c2d105796857f5c60f14330437b376",
+      "notes": "펫 대화창 개편 대응 - 펫창 감지/풀카오/공격목표/이름정하기를 글자 템플릿 탐색으로 변경"
     }
   }
 }
