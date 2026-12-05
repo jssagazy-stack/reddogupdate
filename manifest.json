@@ -84,13 +84,6 @@
       "sha256": "9752450284f87f7f92d68cb6f7bbd6cd56095c3a3a73a43b104652cf7831afc3",
       "notes": "게임 자동실행: 서버목록 페이지 이동 방식 개선(목록 표시 대기 후 페이지 확인·화살표 이동)"
     },
-    "REDDOG_chaejip_rental": {
-      "version": "2026.11.27.3",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.11.27.3/_delta_REDDOG_chaejip_rental.zip",
-      "sha256": "f561dd906cd302f7ff0ef80943a24613258e55ea1683bc86cba78f24be99fc3b",
-      "notes": "잡템 정리 개선: 무게로 창고 갈 때만 상점 방문 / 상점 거래 거부(카오틱 등) 시 화전민 잡화상에서 판매 / 맡긴 뒤에도 무거우면 남은 판매품 창고 보관 / 판매·보관·삭제 품목 추가 / NPC 클릭 전 커서 확인 강화"
-    },
     "dokkaebi": {
       "version": "2026.12.05.2",
       "type": "delta",
@@ -110,6 +103,13 @@
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.06.1/_delta_REDDOG_chaejip.zip",
       "sha256": "4c45a1c4fe1c379aeac4511df250eba4f73c2ba46db92114167c7efcb8d7bc71",
+      "notes": "즐겨찾기 세팅 수정: 두루마리 목록 하단 새 지역(트리아) 추가로 북마크가 엉뚱하게 등록되던 것 - 목록을 넘기며 마을 이름 아래 창고지기/펫 관리인 글자를 찾아 등록"
+    },
+    "REDDOG_chaejip_rental": {
+      "version": "2026.12.06.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.06.1/_delta_REDDOG_chaejip_rental.zip",
+      "sha256": "bf398a09608c7649ad220b75ccdc0755d5b51b56c153dfb5893ffbd5eb7d598b",
       "notes": "즐겨찾기 세팅 수정: 두루마리 목록 하단 새 지역(트리아) 추가로 북마크가 엉뚱하게 등록되던 것 - 목록을 넘기며 마을 이름 아래 창고지기/펫 관리인 글자를 찾아 등록"
     }
   }
