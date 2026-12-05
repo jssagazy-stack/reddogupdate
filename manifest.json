@@ -91,13 +91,6 @@
       "sha256": "f5b628cca84d943c99be981d91e2d78b3a0fb3d0d0a171d734c0e9a2ce9ac5fd",
       "notes": "전투력 확인 2차 - 최근 버린 높은 후보 6개 중 하나와 5% 안이면 확정(빨리 오르는 계정·사이 오독 대응), 현황판 '확인 중 N' 표시 - 로컬 실측"
     },
-    "REDDOG_npc_search": {
-      "version": "2026.12.06.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_npc_search-2026.12.06.1/_delta_REDDOG_npc_search.zip",
-      "sha256": "679b4a537ec7c370c6adc0221577139bd3c2d105796857f5c60f14330437b376",
-      "notes": "펫 대화창 개편 대응 - 펫창 감지/풀카오/공격목표/이름정하기를 글자 템플릿 탐색으로 변경"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.06.1",
       "type": "delta",
@@ -110,6 +103,13 @@
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.06.1/_delta_REDDOG_chaejip_rental.zip",
       "sha256": "bf398a09608c7649ad220b75ccdc0755d5b51b56c153dfb5893ffbd5eb7d598b",
+      "notes": "즐겨찾기 세팅 수정: 두루마리 목록 하단 새 지역(트리아) 추가로 북마크가 엉뚱하게 등록되던 것 - 목록을 넘기며 마을 이름 아래 창고지기/펫 관리인 글자를 찾아 등록"
+    },
+    "REDDOG_npc_search": {
+      "version": "2026.12.06.2",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_npc_search-2026.12.06.2/_delta_REDDOG_npc_search.zip",
+      "sha256": "eed10d57e83460ad7e996d259bcb2e38313a29b351ddd5dccf5bd0fb045adfb2",
       "notes": "즐겨찾기 세팅 수정: 두루마리 목록 하단 새 지역(트리아) 추가로 북마크가 엉뚱하게 등록되던 것 - 목록을 넘기며 마을 이름 아래 창고지기/펫 관리인 글자를 찾아 등록"
     }
   }
