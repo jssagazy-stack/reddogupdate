@@ -106,11 +106,11 @@
       "notes": "즐겨찾기 세팅 수정: 두루마리 목록 하단 새 지역(트리아) 추가로 북마크가 엉뚱하게 등록되던 것 - 목록을 넘기며 마을 이름 아래 창고지기/펫 관리인 글자를 찾아 등록"
     },
     "dokkaebi": {
-      "version": "2026.12.06.5",
+      "version": "2026.12.06.6",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.06.5/_delta_dokkaebi.zip",
-      "sha256": "e5826d50dd65af4853a27809023cb4877a14e8881def03d92f58d53e78b3763b",
-      "notes": "단각 교환 '구매 불가' 다 산 줄도 이름/등급 알아봄(_head_before), 사망 부활 버튼 뜰 때까지 최대 15초 대기 후 누르고 그대로면 재클릭(REVIVE_READY_S) - 로컬 실측"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.06.6/_delta_dokkaebi.zip",
+      "sha256": "26620199a94e0762ab6ad538d958cf0f6e2b39d6695395fdda527c72761a71ff",
+      "notes": "단각 교환·잡화 상점 - 목록 한 번 훑어 품목별 화면 번호 적고 우선순위대로 그 화면만 이동(스크롤 왕복 줄임), scan_buy_ordered/_want_at 신설 - 로컬 실측"
     }
   }
 }
