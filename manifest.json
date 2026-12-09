@@ -77,13 +77,6 @@
       "sha256": "9af99267d2f5b3b41bdf3b71fa95a5f9e654a9daa8582c323567fba384c417b0",
       "notes": "파티 1:1 타겟고정 검사를 본캐 체력바 기준으로 변경: 체력바가 보이면 고정 유지(이름표 가림·배경으로 인한 커서 풀림 반복 제거), 체력바·이름표 모두 안 보일 때만 재고정"
     },
-    "sellerbot": {
-      "version": "2026.11.27.2",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.11.27.2/_delta_sellerbot.zip",
-      "sha256": "9752450284f87f7f92d68cb6f7bbd6cd56095c3a3a73a43b104652cf7831afc3",
-      "notes": "게임 자동실행: 서버목록 페이지 이동 방식 개선(목록 표시 대기 후 페이지 확인·화살표 이동)"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.06.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.08.3/_delta_dokkaebi.zip",
       "sha256": "ddbd8c2409bc7b50586b013f7badb83469d50edfd96c7f19f50666c309c32ecd",
       "notes": "긴급: 12.08.2에서 지워진 hunting 상수(PICK_TOP·DOWN_FILE·DOWN_RISE) 되살림(NameError 해소), 권장 미달 팝업 템플릿 안전장치, 길라잡이 전투력으로 사냥터 상한 - import+실호출(pick(300000)->음산한 폐광 2) 확인"
+    },
+    "sellerbot": {
+      "version": "2026.12.09.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.09.1/_delta_sellerbot.zip",
+      "sha256": "7f4f220bcf2c6aa1be020fc145a949066d5e42afdfe7d3ec925fdba3b9b299bd",
+      "notes": "상점 기억 대응(12-08 업데이트): 멘트가 남아 있으면 재입력 생략·비어 있으면 입력 / 단가 동기화 재개설 시 개설창 Reset 후 새 단가로 재등록"
     }
   }
 }
