@@ -77,13 +77,6 @@
       "sha256": "9af99267d2f5b3b41bdf3b71fa95a5f9e654a9daa8582c323567fba384c417b0",
       "notes": "파티 1:1 타겟고정 검사를 본캐 체력바 기준으로 변경: 체력바가 보이면 고정 유지(이름표 가림·배경으로 인한 커서 풀림 반복 제거), 체력바·이름표 모두 안 보일 때만 재고정"
     },
-    "REDDOG_chaejip_rental": {
-      "version": "2026.12.06.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.06.1/_delta_REDDOG_chaejip_rental.zip",
-      "sha256": "bf398a09608c7649ad220b75ccdc0755d5b51b56c153dfb5893ffbd5eb7d598b",
-      "notes": "즐겨찾기 세팅 수정: 두루마리 목록 하단 새 지역(트리아) 추가로 북마크가 엉뚱하게 등록되던 것 - 목록을 넘기며 마을 이름 아래 창고지기/펫 관리인 글자를 찾아 등록"
-    },
     "REDDOG_npc_search": {
       "version": "2026.12.06.2",
       "type": "delta",
@@ -110,6 +103,13 @@
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.10.1/_delta_REDDOG_chaejip.zip",
       "sha256": "3fe0292fc48c416c429a347373ff16c9c562d933b959fef182b59bb222d3f8f8",
+      "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 '모두 보기'를 못 알아보고 '모두 끄기'로 바꿔 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 잡템 상점 이동: 두루마리 목록을 휠로 넘기며 찾기 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
+    },
+    "REDDOG_chaejip_rental": {
+      "version": "2026.12.10.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.10.1/_delta_REDDOG_chaejip_rental.zip",
+      "sha256": "572edcbf1c97e3eee4e1fdae1f99467a196a5cad4f3e5758a4d0fcc92706c45a",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 '모두 보기'를 못 알아보고 '모두 끄기'로 바꿔 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 잡템 상점 이동: 두루마리 목록을 휠로 넘기며 찾기 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     }
   }
