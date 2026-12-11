@@ -91,13 +91,6 @@
       "sha256": "a2a68bcb25a312e4277fd405ebd935c11dc68738a1fe696cdbf9d5af7f6b3c5b",
       "notes": "거래소 헛클릭 - 배운 아이콘 가장 닮은 한 장으로 판정·같은 그림 재저장 안 함·한 번 정리(tidy_1211)·싼 물건 12시간 기억·판매 중 묶음 물건 안 누름 - 로컬 실측(icon_best/icon_known/_icons_tidy/_is_stack_name/_sell_shown 호출 확인)"
     },
-    "REDDOG_chaejip_rental": {
-      "version": "2026.12.11.3",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.11.3/_delta_REDDOG_chaejip_rental.zip",
-      "sha256": "c7c3c16370651e9e8d9255c4ef6c3cc6e03e8aeedc11cba204b8eb7570750783",
-      "notes": "접속 끊김 판정 보완: 끊긴 순간 클라도 꺼졌으면 '클라 종료'로 표시(네트워크 정상인데 서버 쪽으로 잘못 나오던 것)"
-    },
     "sellerbot": {
       "version": "2026.12.12.1",
       "type": "delta",
@@ -110,6 +103,13 @@
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.12.1/_delta_REDDOG_chaejip.zip",
       "sha256": "0ee765444dfaee9de1974660ab1c494b7f30ee1588b05418c3a119b9d6985c04",
+      "notes": "파티 헤이 캐릭에 도적 추가: 군주·법사 없이 도적만 있어도 헤이 캐릭으로 인식(파티 탈퇴·재요청 반복 해결)"
+    },
+    "REDDOG_chaejip_rental": {
+      "version": "2026.12.12.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.12.1/_delta_REDDOG_chaejip_rental.zip",
+      "sha256": "e70efce3de4dbbd13bd44420f82d52dbaedc454d654a4c8049afd8132c2b6fcb",
       "notes": "파티 헤이 캐릭에 도적 추가: 군주·법사 없이 도적만 있어도 헤이 캐릭으로 인식(파티 탈퇴·재요청 반복 해결)"
     }
   }
