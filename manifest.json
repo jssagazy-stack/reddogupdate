@@ -91,13 +91,6 @@
       "sha256": "a2a68bcb25a312e4277fd405ebd935c11dc68738a1fe696cdbf9d5af7f6b3c5b",
       "notes": "거래소 헛클릭 - 배운 아이콘 가장 닮은 한 장으로 판정·같은 그림 재저장 안 함·한 번 정리(tidy_1211)·싼 물건 12시간 기억·판매 중 묶음 물건 안 누름 - 로컬 실측(icon_best/icon_known/_icons_tidy/_is_stack_name/_sell_shown 호출 확인)"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.11.3",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.11.3/_delta_REDDOG_chaejip.zip",
-      "sha256": "7898022ad97e89db8293c881839eed928c55606cecb5cc6794b46c44e742c8a8",
-      "notes": "접속 끊김 판정 보완: 끊긴 순간 클라도 꺼졌으면 '클라 종료'로 표시(네트워크 정상인데 서버 쪽으로 잘못 나오던 것)"
-    },
     "REDDOG_chaejip_rental": {
       "version": "2026.12.11.3",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.12.1/_delta_sellerbot.zip",
       "sha256": "ae0da42ed2d6b61d643242d087d41c3c9c734b34e2ae0e8073cb6cd743178019",
       "notes": "단가 연동 복구: 가상 네트워크 어댑터가 있는 PC에서 메인 단가 방송이 연동 PC에 닿지 않던 것(공유기 대역으로도 방송) / 접속 끊김 원인 기록·진단 파일 자동 전송"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.12.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.12.1/_delta_REDDOG_chaejip.zip",
+      "sha256": "0ee765444dfaee9de1974660ab1c494b7f30ee1588b05418c3a119b9d6985c04",
+      "notes": "파티 헤이 캐릭에 도적 추가: 군주·법사 없이 도적만 있어도 헤이 캐릭으로 인식(파티 탈퇴·재요청 반복 해결)"
     }
   }
 }
