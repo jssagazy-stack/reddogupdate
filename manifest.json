@@ -77,13 +77,6 @@
       "sha256": "9af99267d2f5b3b41bdf3b71fa95a5f9e654a9daa8582c323567fba384c417b0",
       "notes": "파티 1:1 타겟고정 검사를 본캐 체력바 기준으로 변경: 체력바가 보이면 고정 유지(이름표 가림·배경으로 인한 커서 풀림 반복 제거), 체력바·이름표 모두 안 보일 때만 재고정"
     },
-    "sellerbot": {
-      "version": "2026.12.09.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.09.1/_delta_sellerbot.zip",
-      "sha256": "7f4f220bcf2c6aa1be020fc145a949066d5e42afdfe7d3ec925fdba3b9b299bd",
-      "notes": "상점 기억 대응(12-08 업데이트): 멘트가 남아 있으면 재입력 생략·비어 있으면 입력 / 단가 동기화 재개설 시 개설창 Reset 후 새 단가로 재등록"
-    },
     "REDDOG_npc_search": {
       "version": "2026.12.10.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.11.3/_delta_REDDOG_chaejip_rental.zip",
       "sha256": "c7c3c16370651e9e8d9255c4ef6c3cc6e03e8aeedc11cba204b8eb7570750783",
       "notes": "접속 끊김 판정 보완: 끊긴 순간 클라도 꺼졌으면 '클라 종료'로 표시(네트워크 정상인데 서버 쪽으로 잘못 나오던 것)"
+    },
+    "sellerbot": {
+      "version": "2026.12.12.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.12.1/_delta_sellerbot.zip",
+      "sha256": "ae0da42ed2d6b61d643242d087d41c3c9c734b34e2ae0e8073cb6cd743178019",
+      "notes": "단가 연동 복구: 가상 네트워크 어댑터가 있는 PC에서 메인 단가 방송이 연동 PC에 닿지 않던 것(공유기 대역으로도 방송) / 접속 끊김 원인 기록·진단 파일 자동 전송"
     }
   }
 }
