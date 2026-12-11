@@ -84,13 +84,6 @@
       "sha256": "7f4f220bcf2c6aa1be020fc145a949066d5e42afdfe7d3ec925fdba3b9b299bd",
       "notes": "상점 기억 대응(12-08 업데이트): 멘트가 남아 있으면 재입력 생략·비어 있으면 입력 / 단가 동기화 재개설 시 개설창 Reset 후 새 단가로 재등록"
     },
-    "REDDOG_chaejip_rental": {
-      "version": "2026.12.10.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.10.1/_delta_REDDOG_chaejip_rental.zip",
-      "sha256": "572edcbf1c97e3eee4e1fdae1f99467a196a5cad4f3e5758a4d0fcc92706c45a",
-      "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 '모두 보기'를 못 알아보고 '모두 끄기'로 바꿔 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 잡템 상점 이동: 두루마리 목록을 휠로 넘기며 찾기 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
-    },
     "REDDOG_npc_search": {
       "version": "2026.12.10.1",
       "type": "delta",
@@ -110,6 +103,13 @@
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.11.1/_delta_REDDOG_chaejip.zip",
       "sha256": "2989208b3f50de6e948f45b67691f0de2dcf80b9ee43b48b42e9c59d34d0d4f2",
+      "notes": "접속 끊김 원인 기록: 게임 서버 연결·공유기·인터넷 상태를 남기고 끊기면 판정 / 창이 살아 있어도 접속끊김 진단 파일 생성 / 진단 파일 자동 전송(진단이 생길 때만)"
+    },
+    "REDDOG_chaejip_rental": {
+      "version": "2026.12.11.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.11.1/_delta_REDDOG_chaejip_rental.zip",
+      "sha256": "aa1868e4f28d2a72131435423d82a9df6e334f9007ef04003b1ed4495c9861f9",
       "notes": "접속 끊김 원인 기록: 게임 서버 연결·공유기·인터넷 상태를 남기고 끊기면 판정 / 창이 살아 있어도 접속끊김 진단 파일 생성 / 진단 파일 자동 전송(진단이 생길 때만)"
     }
   }
