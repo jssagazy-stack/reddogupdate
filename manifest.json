@@ -98,18 +98,18 @@
       "sha256": "a2a68bcb25a312e4277fd405ebd935c11dc68738a1fe696cdbf9d5af7f6b3c5b",
       "notes": "거래소 헛클릭 - 배운 아이콘 가장 닮은 한 장으로 판정·같은 그림 재저장 안 함·한 번 정리(tidy_1211)·싼 물건 12시간 기억·판매 중 묶음 물건 안 누름 - 로컬 실측(icon_best/icon_known/_icons_tidy/_is_stack_name/_sell_shown 호출 확인)"
     },
-    "REDDOG_chaejip_rental": {
-      "version": "2026.12.11.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.11.1/_delta_REDDOG_chaejip_rental.zip",
-      "sha256": "aa1868e4f28d2a72131435423d82a9df6e334f9007ef04003b1ed4495c9861f9",
-      "notes": "접속 끊김 원인 기록: 게임 서버 연결·공유기·인터넷 상태를 남기고 끊기면 판정 / 창이 살아 있어도 접속끊김 진단 파일 생성 / 진단 파일 자동 전송(진단이 생길 때만)"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.11.2",
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.11.2/_delta_REDDOG_chaejip.zip",
       "sha256": "d0d47c927f8da0b361b4864790ccf93905d32a2fc3f5999fd201d07459022d37",
+      "notes": "접속 끊김 진단에 끊김 순간 게임 화면 2장 첨부(끊김 직후·2분 뒤) / 진단 전송 묶음 상한 확대"
+    },
+    "REDDOG_chaejip_rental": {
+      "version": "2026.12.11.2",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.11.2/_delta_REDDOG_chaejip_rental.zip",
+      "sha256": "c0f848d1a0b656dcea25be981e298e92dbbfe62e54b4bc66132620bd58215022",
       "notes": "접속 끊김 진단에 끊김 순간 게임 화면 2장 첨부(끊김 직후·2분 뒤) / 진단 전송 묶음 상한 확대"
     }
   }
