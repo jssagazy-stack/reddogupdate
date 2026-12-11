@@ -84,13 +84,6 @@
       "sha256": "7f4f220bcf2c6aa1be020fc145a949066d5e42afdfe7d3ec925fdba3b9b299bd",
       "notes": "상점 기억 대응(12-08 업데이트): 멘트가 남아 있으면 재입력 생략·비어 있으면 입력 / 단가 동기화 재개설 시 개설창 Reset 후 새 단가로 재등록"
     },
-    "dokkaebi": {
-      "version": "2026.12.10.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.10.1/_delta_dokkaebi.zip",
-      "sha256": "83335938e41927e0773ed6a8d15f5a138d2f05e7d148f2dadd416fac71435ab8",
-      "notes": "이벤트 도깨비 비경(일일 비경 뒤 하루 10분·적합 마지막 단계, event_bg 세 모드 기본 켬), 상시 귀족 지구를 글자로 찾기, 비경 남은 시간 값 칸 글자로 읽기 - 로컬 실측(run_one event·time_left·_row_at·on('event_bg') 호출 확인)"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.10.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_npc_search-2026.12.10.1/_delta_REDDOG_npc_search.zip",
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
+    },
+    "dokkaebi": {
+      "version": "2026.12.11.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.11.1/_delta_dokkaebi.zip",
+      "sha256": "a2a68bcb25a312e4277fd405ebd935c11dc68738a1fe696cdbf9d5af7f6b3c5b",
+      "notes": "거래소 헛클릭 - 배운 아이콘 가장 닮은 한 장으로 판정·같은 그림 재저장 안 함·한 번 정리(tidy_1211)·싼 물건 12시간 기억·판매 중 묶음 물건 안 누름 - 로컬 실측(icon_best/icon_known/_icons_tidy/_is_stack_name/_sell_shown 호출 확인)"
     }
   }
 }
