@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "sellerbot": {
-      "version": "2026.12.12.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.12.1/_delta_sellerbot.zip",
-      "sha256": "ae0da42ed2d6b61d643242d087d41c3c9c734b34e2ae0e8073cb6cd743178019",
-      "notes": "단가 연동 복구: 가상 네트워크 어댑터가 있는 PC에서 메인 단가 방송이 연동 PC에 닿지 않던 것(공유기 대역으로도 방송) / 접속 끊김 원인 기록·진단 파일 자동 전송"
-    },
     "dokkaebi": {
       "version": "2026.12.12.1",
       "type": "delta",
@@ -110,6 +103,13 @@
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.12.3/_delta_REDDOG_chaejip_rental.zip",
       "sha256": "5c06c0685c7a3f6cf8de64628e55ed6cecf884141033f749a3dab28e3d5514ac",
+      "notes": "게임 업데이트 후 사망을 감지하지 못하던 문제 수정(체력바와 체력 숫자를 함께 확인) / 서버 접속이 끊긴 상태에서는 리스타트를 반복하지 않고 정지 / 접속 끊김 진단 정확도 개선 / 사망 직전 기록 자동 전송"
+    },
+    "sellerbot": {
+      "version": "2026.12.12.2",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.12.2/_delta_sellerbot.zip",
+      "sha256": "2b969868faab4a1d22aa6971893dabc545ef134ccfcec99e8c716954009abb2e",
       "notes": "게임 업데이트 후 사망을 감지하지 못하던 문제 수정(체력바와 체력 숫자를 함께 확인) / 서버 접속이 끊긴 상태에서는 리스타트를 반복하지 않고 정지 / 접속 끊김 진단 정확도 개선 / 사망 직전 기록 자동 전송"
     }
   }
