@@ -98,19 +98,19 @@
       "sha256": "ae0da42ed2d6b61d643242d087d41c3c9c734b34e2ae0e8073cb6cd743178019",
       "notes": "단가 연동 복구: 가상 네트워크 어댑터가 있는 PC에서 메인 단가 방송이 연동 PC에 닿지 않던 것(공유기 대역으로도 방송) / 접속 끊김 원인 기록·진단 파일 자동 전송"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.12.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.12.1/_delta_REDDOG_chaejip.zip",
-      "sha256": "0ee765444dfaee9de1974660ab1c494b7f30ee1588b05418c3a119b9d6985c04",
-      "notes": "파티 헤이 캐릭에 도적 추가: 군주·법사 없이 도적만 있어도 헤이 캐릭으로 인식(파티 탈퇴·재요청 반복 해결)"
-    },
     "REDDOG_chaejip_rental": {
       "version": "2026.12.12.1",
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.12.1/_delta_REDDOG_chaejip_rental.zip",
       "sha256": "e70efce3de4dbbd13bd44420f82d52dbaedc454d654a4c8049afd8132c2b6fcb",
       "notes": "파티 헤이 캐릭에 도적 추가: 군주·법사 없이 도적만 있어도 헤이 캐릭으로 인식(파티 탈퇴·재요청 반복 해결)"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.12.2",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.12.2/_delta_REDDOG_chaejip.zip",
+      "sha256": "ee50f298a83c6b8e6a1af433b4415e80c0c4cb4e594f198675af5a65cca22162",
+      "notes": "시작 절차 중 게임이 꺼지면 바로 멈추고 자동 재접속으로 넘어가도록 수정(게임 창 없이 파티 요청을 반복하던 것) / 접속 직후 꺼져도 자동 재접속"
     }
   }
 }
