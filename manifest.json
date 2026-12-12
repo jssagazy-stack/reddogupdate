@@ -91,13 +91,6 @@
       "sha256": "ae0da42ed2d6b61d643242d087d41c3c9c734b34e2ae0e8073cb6cd743178019",
       "notes": "단가 연동 복구: 가상 네트워크 어댑터가 있는 PC에서 메인 단가 방송이 연동 PC에 닿지 않던 것(공유기 대역으로도 방송) / 접속 끊김 원인 기록·진단 파일 자동 전송"
     },
-    "REDDOG_chaejip_rental": {
-      "version": "2026.12.12.2",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.12.2/_delta_REDDOG_chaejip_rental.zip",
-      "sha256": "56e3268658f2cf7ac9b2947e2ba94e9cbeb9a8feb637f109c0c64eab29e08496",
-      "notes": "시작 절차 중 게임이 꺼지면 바로 멈추고 자동 재접속으로 넘어가도록 수정(게임 창 없이 파티 요청을 반복하던 것) / 접속 직후 꺼져도 자동 재접속"
-    },
     "dokkaebi": {
       "version": "2026.12.12.1",
       "type": "delta",
@@ -110,6 +103,13 @@
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.12.3/_delta_REDDOG_chaejip.zip",
       "sha256": "623ecaf7bf0650e0bfc94b20474a82787a494bd413858e9393862b3f367fe738",
+      "notes": "게임 업데이트 후 사망을 감지하지 못하던 문제 수정(체력바와 체력 숫자를 함께 확인) / 서버 접속이 끊긴 상태에서는 리스타트를 반복하지 않고 정지 / 접속 끊김 진단 정확도 개선 / 사망 직전 기록 자동 전송"
+    },
+    "REDDOG_chaejip_rental": {
+      "version": "2026.12.12.3",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.12.3/_delta_REDDOG_chaejip_rental.zip",
+      "sha256": "5c06c0685c7a3f6cf8de64628e55ed6cecf884141033f749a3dab28e3d5514ac",
       "notes": "게임 업데이트 후 사망을 감지하지 못하던 문제 수정(체력바와 체력 숫자를 함께 확인) / 서버 접속이 끊긴 상태에서는 리스타트를 반복하지 않고 정지 / 접속 끊김 진단 정확도 개선 / 사망 직전 기록 자동 전송"
     }
   }
