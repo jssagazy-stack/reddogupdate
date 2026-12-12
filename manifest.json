@@ -91,13 +91,6 @@
       "sha256": "ae0da42ed2d6b61d643242d087d41c3c9c734b34e2ae0e8073cb6cd743178019",
       "notes": "단가 연동 복구: 가상 네트워크 어댑터가 있는 PC에서 메인 단가 방송이 연동 PC에 닿지 않던 것(공유기 대역으로도 방송) / 접속 끊김 원인 기록·진단 파일 자동 전송"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.12.2",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.12.2/_delta_REDDOG_chaejip.zip",
-      "sha256": "ee50f298a83c6b8e6a1af433b4415e80c0c4cb4e594f198675af5a65cca22162",
-      "notes": "시작 절차 중 게임이 꺼지면 바로 멈추고 자동 재접속으로 넘어가도록 수정(게임 창 없이 파티 요청을 반복하던 것) / 접속 직후 꺼져도 자동 재접속"
-    },
     "REDDOG_chaejip_rental": {
       "version": "2026.12.12.2",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.12.1/_delta_dokkaebi.zip",
       "sha256": "8f808ff1872b940a948f6e1059614d481d407a08bff6cdae5ed7df706d4a2424",
       "notes": "몹 없으면 걸어서 찾기(roam 신규) - AUTO 지키기 roam_check·절전 '대기 중' 1분이면 한 번 깨움(roam_ps)·사냥터 도착 시 roam_reset·자리 잡으면 더 안 봄 - 로컬 실측(roam 함수/GameOps 필드/_stay 연동 호출 확인)"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.12.3",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.12.3/_delta_REDDOG_chaejip.zip",
+      "sha256": "623ecaf7bf0650e0bfc94b20474a82787a494bd413858e9393862b3f367fe738",
+      "notes": "게임 업데이트 후 사망을 감지하지 못하던 문제 수정(체력바와 체력 숫자를 함께 확인) / 서버 접속이 끊긴 상태에서는 리스타트를 반복하지 않고 정지 / 접속 끊김 진단 정확도 개선 / 사망 직전 기록 자동 전송"
     }
   }
 }
