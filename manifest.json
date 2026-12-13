@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "dokkaebi": {
-      "version": "2026.12.12.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.12.1/_delta_dokkaebi.zip",
-      "sha256": "8f808ff1872b940a948f6e1059614d481d407a08bff6cdae5ed7df706d4a2424",
-      "notes": "몹 없으면 걸어서 찾기(roam 신규) - AUTO 지키기 roam_check·절전 '대기 중' 1분이면 한 번 깨움(roam_ps)·사냥터 도착 시 roam_reset·자리 잡으면 더 안 봄 - 로컬 실측(roam 함수/GameOps 필드/_stay 연동 호출 확인)"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.13.2",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.13.2/_delta_sellerbot.zip",
       "sha256": "c9f28410e2466c71c5db0a47e8539955bd862633e7be99e11286738737833d5b",
       "notes": "자동 접속이 화면을 확인하며 단계별로 진행(대기열에서 다음 단계를 누르던 문제 수정, 대기열은 끝까지 대기) / 게임 안이 아닐 때 시작하면 접속부터 이어서 진행"
+    },
+    "dokkaebi": {
+      "version": "2026.12.14.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.1/_delta_dokkaebi.zip",
+      "sha256": "43f8689bbb9b82131ae95100eb328da163bf9a0e6c0a568371cda9bc3e6eea64",
+      "notes": "전투력 - 추천 사냥터 창 값은 confirmed(다른 출처와 맞을 때)만 상한/거절·칼 아이콘 빼고 읽기·쉼표를 숫자로 읽은 일곱 자리 버림·진척기록도 note_power로 거름 - 로컬 실측(power_of('2721358')=None, ('272,358')=272358, pick(272358)='음산한 폐광 1')"
     }
   }
 }
