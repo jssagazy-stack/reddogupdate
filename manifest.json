@@ -91,13 +91,6 @@
       "sha256": "8f808ff1872b940a948f6e1059614d481d407a08bff6cdae5ed7df706d4a2424",
       "notes": "몹 없으면 걸어서 찾기(roam 신규) - AUTO 지키기 roam_check·절전 '대기 중' 1분이면 한 번 깨움(roam_ps)·사냥터 도착 시 roam_reset·자리 잡으면 더 안 봄 - 로컬 실측(roam 함수/GameOps 필드/_stay 연동 호출 확인)"
     },
-    "REDDOG_chaejip_rental": {
-      "version": "2026.12.12.3",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.12.3/_delta_REDDOG_chaejip_rental.zip",
-      "sha256": "5c06c0685c7a3f6cf8de64628e55ed6cecf884141033f749a3dab28e3d5514ac",
-      "notes": "게임 업데이트 후 사망을 감지하지 못하던 문제 수정(체력바와 체력 숫자를 함께 확인) / 서버 접속이 끊긴 상태에서는 리스타트를 반복하지 않고 정지 / 접속 끊김 진단 정확도 개선 / 사망 직전 기록 자동 전송"
-    },
     "sellerbot": {
       "version": "2026.12.12.2",
       "type": "delta",
@@ -110,6 +103,13 @@
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.13.1/_delta_REDDOG_chaejip.zip",
       "sha256": "4dcc7c0c54dbd32fe2115a68ca4c4c64b7d1ab1bbd99ddf703b306f9978d091b",
+      "notes": "창고로 가기 전에 마을로 먼저 귀환하도록 변경(필드에 서 있던 시간 제거, 두루마리 만료 시 필드에서 멈추던 문제 수정) / 귀환이 두 번 안 되면 창고로 대피 / 점검·대기열 대응 자동 접속(게임자동실행+자동 시작 체크 시) / 윈도우 시작 시 실행 옵션 추가 / 서버 끊김 후 자동 재접속 / 사망 과정 기록 자동 전송"
+    },
+    "REDDOG_chaejip_rental": {
+      "version": "2026.12.13.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.13.1/_delta_REDDOG_chaejip_rental.zip",
+      "sha256": "0efac9aa69c4cceb0ac2ccaa2ee97339a68e1cb6ab6296814901fdd3647b231c",
       "notes": "창고로 가기 전에 마을로 먼저 귀환하도록 변경(필드에 서 있던 시간 제거, 두루마리 만료 시 필드에서 멈추던 문제 수정) / 귀환이 두 번 안 되면 창고로 대피 / 점검·대기열 대응 자동 접속(게임자동실행+자동 시작 체크 시) / 윈도우 시작 시 실행 옵션 추가 / 서버 끊김 후 자동 재접속 / 사망 과정 기록 자동 전송"
     }
   }
