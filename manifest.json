@@ -91,13 +91,6 @@
       "sha256": "8f808ff1872b940a948f6e1059614d481d407a08bff6cdae5ed7df706d4a2424",
       "notes": "몹 없으면 걸어서 찾기(roam 신규) - AUTO 지키기 roam_check·절전 '대기 중' 1분이면 한 번 깨움(roam_ps)·사냥터 도착 시 roam_reset·자리 잡으면 더 안 봄 - 로컬 실측(roam 함수/GameOps 필드/_stay 연동 호출 확인)"
     },
-    "sellerbot": {
-      "version": "2026.12.13.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.13.1/_delta_sellerbot.zip",
-      "sha256": "3a1c5dfb95b73d74becd28fdf8fd49a8b945f6f5db3627d57592ed11962c14df",
-      "notes": "점검·대기열 대응 자동 접속(게임자동실행+자동 시작 체크 시) / 윈도우 시작 시 실행 옵션 추가 / 서버 끊김 후 자동 재접속 / 사망 과정 기록 자동 전송"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.13.2",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.13.2/_delta_REDDOG_chaejip_rental.zip",
       "sha256": "9737e29f8fccd050389ea1b582583423e9aed4ebe7e936064907a03a39533a91",
       "notes": "시작할 때 마을에서 체력·마나를 확인한 뒤 사냥터로 이동(시작 절차 중 사망 방지) / 자동 접속이 화면을 확인하며 단계별로 진행(대기열에서 다음 단계를 누르던 문제 수정, 대기열은 끝까지 대기) / 게임 안이 아닐 때 시작하면 접속부터 이어서 진행"
+    },
+    "sellerbot": {
+      "version": "2026.12.13.2",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.13.2/_delta_sellerbot.zip",
+      "sha256": "c9f28410e2466c71c5db0a47e8539955bd862633e7be99e11286738737833d5b",
+      "notes": "자동 접속이 화면을 확인하며 단계별로 진행(대기열에서 다음 단계를 누르던 문제 수정, 대기열은 끝까지 대기) / 게임 안이 아닐 때 시작하면 접속부터 이어서 진행"
     }
   }
 }
