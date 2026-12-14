@@ -98,19 +98,19 @@
       "sha256": "11ce59b1d370e11c1cbfd13a0ffe0ec58ea85c8d45d7523e0c617207802c6e82",
       "notes": "전투력 틀린 저장 최고값(78031)에 묶이던 것 - 내리기·올리기 모두 서로 다른 두 곳(가방·HUD)이 맞을 때만, 새 설치 첫 읽기는 임시 - 로컬 실측(78031 저장상태서 hud 278584->78031 유지, 이어 bag 278584->278584 교정. config/bag_power.txt 배포 미포함 확인)"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.14.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.14.1/_delta_REDDOG_chaejip.zip",
-      "sha256": "92135a965bd0f1549b4737e76ae7d4048b6453458241d37152becdac5c47f0c2",
-      "notes": "사냥터 텔포 후 위험 지역(타르곤 습지·용의 계곡 등)에 떨어지면 도착 즉시 귀환(도착 직후 사망 감소)"
-    },
     "REDDOG_chaejip_rental": {
       "version": "2026.12.14.1",
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.14.1/_delta_REDDOG_chaejip_rental.zip",
       "sha256": "e523ee7edee53fac0b1d91df0f1c3729d9ca21b498b71e470469f52e034aba8e",
       "notes": "사냥터 텔포 후 위험 지역(타르곤 습지·용의 계곡 등)에 떨어지면 도착 즉시 귀환(도착 직후 사망 감소)"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.14.2",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.14.2/_delta_REDDOG_chaejip.zip",
+      "sha256": "055ad211b5b7409a51f0c6d9489ec9ef0e12e6bf4adf53b573861433e58bd2c4",
+      "notes": "게임이 꺼지거나 접속이 끊겼을 때 남기는 진단 기록에 PC 메모리 사용 정보 추가"
     }
   }
 }
