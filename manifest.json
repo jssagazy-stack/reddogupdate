@@ -106,11 +106,11 @@
       "notes": "게임이 꺼지거나 접속이 끊겼을 때 남기는 진단 기록에 PC 메모리 사용 정보 추가"
     },
     "dokkaebi": {
-      "version": "2026.12.14.4",
+      "version": "2026.12.14.5",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.4/_delta_dokkaebi.zip",
-      "sha256": "d4b73f7df94c7cf0c3c9f02ad31c22a6d628f0e5bf708dcbd42679101a550031",
-      "notes": "보물찾기 - 같은 지역이면 세계지도 지역 목록 다시 안 열기(상자마다 되풀이하던 스크롤 없앰) - 로컬 실측(map_name(검은화면)=None, open_zone_map 확인)"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.5/_delta_dokkaebi.zip",
+      "sha256": "a642216a204f79cf264e03c456a99de160e534146a52a915f2f632832e36670a",
+      "notes": "한 번 실행을 모드 라디오에서 빼고 [▶ 한 번 실행] 단추로(끝나면 고른 모드로 이어 돎), 한 번 실행 중엔 업데이트 미룸, 재시작 뒤 자동성장보다 resume.json 먼저 - 로컬 실측(import·leave_once->grow_farm·GUI 라디오3+단추 확인)"
     }
   }
 }
