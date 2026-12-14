@@ -98,19 +98,19 @@
       "sha256": "9737e29f8fccd050389ea1b582583423e9aed4ebe7e936064907a03a39533a91",
       "notes": "시작할 때 마을에서 체력·마나를 확인한 뒤 사냥터로 이동(시작 절차 중 사망 방지) / 자동 접속이 화면을 확인하며 단계별로 진행(대기열에서 다음 단계를 누르던 문제 수정, 대기열은 끝까지 대기) / 게임 안이 아닐 때 시작하면 접속부터 이어서 진행"
     },
-    "dokkaebi": {
-      "version": "2026.12.14.2",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.2/_delta_dokkaebi.zip",
-      "sha256": "ddbb19e947a716016045a288b77297bb20ba73032420b99cf7bdae933ee7f025",
-      "notes": "보물찾기 자동 진행(한 번 실행: 남은 보물상자 걸어서 모두 열고 완료 보상) - treasure·mapcoord 신규, 보물지점 19지역 91개, 템플릿 9개 - 로컬 실측(import·POINTS 19/91·mapcoord one/two 로드 확인)"
-    },
     "sellerbot": {
       "version": "2026.12.14.1",
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.14.1/_delta_sellerbot.zip",
       "sha256": "78bae7a0cb2e825671176e83c8379161daafbd8c260db98f6997b40b64ad5d8f",
       "notes": "연속 사망으로 판매가 중단된 뒤 10분 동안 안 죽으면 판매 자리로 돌아가 자동으로 다시 개설 / 사망 후 판매 자리로 복귀했을 때 파티 힐·초대 뒤 상점을 바로 다시 열지 않던 문제 수정"
+    },
+    "dokkaebi": {
+      "version": "2026.12.14.3",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.3/_delta_dokkaebi.zip",
+      "sha256": "11ce59b1d370e11c1cbfd13a0ffe0ec58ea85c8d45d7523e0c617207802c6e82",
+      "notes": "전투력 틀린 저장 최고값(78031)에 묶이던 것 - 내리기·올리기 모두 서로 다른 두 곳(가방·HUD)이 맞을 때만, 새 설치 첫 읽기는 임시 - 로컬 실측(78031 저장상태서 hud 278584->78031 유지, 이어 bag 278584->278584 교정. config/bag_power.txt 배포 미포함 확인)"
     }
   }
 }
