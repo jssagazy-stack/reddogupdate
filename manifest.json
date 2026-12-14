@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "sellerbot": {
-      "version": "2026.12.14.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.14.1/_delta_sellerbot.zip",
-      "sha256": "78bae7a0cb2e825671176e83c8379161daafbd8c260db98f6997b40b64ad5d8f",
-      "notes": "연속 사망으로 판매가 중단된 뒤 10분 동안 안 죽으면 판매 자리로 돌아가 자동으로 다시 개설 / 사망 후 판매 자리로 복귀했을 때 파티 힐·초대 뒤 상점을 바로 다시 열지 않던 문제 수정"
-    },
     "dokkaebi": {
       "version": "2026.12.14.3",
       "type": "delta",
@@ -110,6 +103,13 @@
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.14.2/_delta_REDDOG_chaejip_rental.zip",
       "sha256": "32be4230a0c58e9e5dd74798557a95d8188dff917d776adfec31a65d17c864f5",
+      "notes": "게임이 꺼지거나 접속이 끊겼을 때 남기는 진단 기록에 PC 메모리 사용 정보 추가"
+    },
+    "sellerbot": {
+      "version": "2026.12.14.2",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.14.2/_delta_sellerbot.zip",
+      "sha256": "64ab2048a367456a88e41a7e295b516a3abba5b67c4c7df61c85ebc4c604949c",
       "notes": "게임이 꺼지거나 접속이 끊겼을 때 남기는 진단 기록에 PC 메모리 사용 정보 추가"
     }
   }
