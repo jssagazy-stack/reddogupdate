@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "REDDOG_chaejip_rental": {
-      "version": "2026.12.14.2",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.14.2/_delta_REDDOG_chaejip_rental.zip",
-      "sha256": "32be4230a0c58e9e5dd74798557a95d8188dff917d776adfec31a65d17c864f5",
-      "notes": "게임이 꺼지거나 접속이 끊겼을 때 남기는 진단 기록에 PC 메모리 사용 정보 추가"
-    },
     "sellerbot": {
       "version": "2026.12.14.2",
       "type": "delta",
@@ -110,6 +103,13 @@
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.15.1/_delta_REDDOG_chaejip.zip",
       "sha256": "77023574bd197e7200c31a5a333c3f9113524e6dc57a7c59d110fb87ca4a9ce3",
+      "notes": "귀환할 마나가 모인 뒤에만 사냥터로 출발 / F11(마나 회복)이 안 들으면 안내하고 마을에서 대기 / 마을에서 몬스터에게 맞으면 바로 창고로 대피"
+    },
+    "REDDOG_chaejip_rental": {
+      "version": "2026.12.15.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.15.1/_delta_REDDOG_chaejip_rental.zip",
+      "sha256": "b336d8261e4662d9c166dfd9f3234d85b3d63791f384b90950f289f51d16eb44",
       "notes": "귀환할 마나가 모인 뒤에만 사냥터로 출발 / F11(마나 회복)이 안 들으면 안내하고 마을에서 대기 / 마을에서 몬스터에게 맞으면 바로 창고로 대피"
     }
   }
