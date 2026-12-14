@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "dokkaebi": {
-      "version": "2026.12.14.3",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.3/_delta_dokkaebi.zip",
-      "sha256": "11ce59b1d370e11c1cbfd13a0ffe0ec58ea85c8d45d7523e0c617207802c6e82",
-      "notes": "전투력 틀린 저장 최고값(78031)에 묶이던 것 - 내리기·올리기 모두 서로 다른 두 곳(가방·HUD)이 맞을 때만, 새 설치 첫 읽기는 임시 - 로컬 실측(78031 저장상태서 hud 278584->78031 유지, 이어 bag 278584->278584 교정. config/bag_power.txt 배포 미포함 확인)"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.14.2",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.14.2/_delta_sellerbot.zip",
       "sha256": "64ab2048a367456a88e41a7e295b516a3abba5b67c4c7df61c85ebc4c604949c",
       "notes": "게임이 꺼지거나 접속이 끊겼을 때 남기는 진단 기록에 PC 메모리 사용 정보 추가"
+    },
+    "dokkaebi": {
+      "version": "2026.12.14.4",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.4/_delta_dokkaebi.zip",
+      "sha256": "d4b73f7df94c7cf0c3c9f02ad31c22a6d628f0e5bf708dcbd42679101a550031",
+      "notes": "보물찾기 - 같은 지역이면 세계지도 지역 목록 다시 안 열기(상자마다 되풀이하던 스크롤 없앰) - 로컬 실측(map_name(검은화면)=None, open_zone_map 확인)"
     }
   }
 }
