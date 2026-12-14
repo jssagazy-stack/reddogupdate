@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.13.2",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.13.2/_delta_REDDOG_chaejip.zip",
-      "sha256": "980fd7a0e9be0bad36f1b535dab532840592424a825413885293bf1ea69ecfb1",
-      "notes": "시작할 때 마을에서 체력·마나를 확인한 뒤 사냥터로 이동(시작 절차 중 사망 방지) / 자동 접속이 화면을 확인하며 단계별로 진행(대기열에서 다음 단계를 누르던 문제 수정, 대기열은 끝까지 대기) / 게임 안이 아닐 때 시작하면 접속부터 이어서 진행"
-    },
     "REDDOG_chaejip_rental": {
       "version": "2026.12.13.2",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.3/_delta_dokkaebi.zip",
       "sha256": "11ce59b1d370e11c1cbfd13a0ffe0ec58ea85c8d45d7523e0c617207802c6e82",
       "notes": "전투력 틀린 저장 최고값(78031)에 묶이던 것 - 내리기·올리기 모두 서로 다른 두 곳(가방·HUD)이 맞을 때만, 새 설치 첫 읽기는 임시 - 로컬 실측(78031 저장상태서 hud 278584->78031 유지, 이어 bag 278584->278584 교정. config/bag_power.txt 배포 미포함 확인)"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.14.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.14.1/_delta_REDDOG_chaejip.zip",
+      "sha256": "92135a965bd0f1549b4737e76ae7d4048b6453458241d37152becdac5c47f0c2",
+      "notes": "사냥터 텔포 후 위험 지역(타르곤 습지·용의 계곡 등)에 떨어지면 도착 즉시 귀환(도착 직후 사망 감소)"
     }
   }
 }
