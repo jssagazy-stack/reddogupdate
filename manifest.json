@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.14.2",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.14.2/_delta_REDDOG_chaejip.zip",
-      "sha256": "055ad211b5b7409a51f0c6d9489ec9ef0e12e6bf4adf53b573861433e58bd2c4",
-      "notes": "게임이 꺼지거나 접속이 끊겼을 때 남기는 진단 기록에 PC 메모리 사용 정보 추가"
-    },
     "REDDOG_chaejip_rental": {
       "version": "2026.12.14.2",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.5/_delta_dokkaebi.zip",
       "sha256": "a642216a204f79cf264e03c456a99de160e534146a52a915f2f632832e36670a",
       "notes": "한 번 실행을 모드 라디오에서 빼고 [▶ 한 번 실행] 단추로(끝나면 고른 모드로 이어 돎), 한 번 실행 중엔 업데이트 미룸, 재시작 뒤 자동성장보다 resume.json 먼저 - 로컬 실측(import·leave_once->grow_farm·GUI 라디오3+단추 확인)"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.15.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.15.1/_delta_REDDOG_chaejip.zip",
+      "sha256": "77023574bd197e7200c31a5a333c3f9113524e6dc57a7c59d110fb87ca4a9ce3",
+      "notes": "귀환할 마나가 모인 뒤에만 사냥터로 출발 / F11(마나 회복)이 안 들으면 안내하고 마을에서 대기 / 마을에서 몬스터에게 맞으면 바로 창고로 대피"
     }
   }
 }
