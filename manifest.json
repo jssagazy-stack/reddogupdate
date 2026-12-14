@@ -106,11 +106,11 @@
       "notes": "자동 접속이 화면을 확인하며 단계별로 진행(대기열에서 다음 단계를 누르던 문제 수정, 대기열은 끝까지 대기) / 게임 안이 아닐 때 시작하면 접속부터 이어서 진행"
     },
     "dokkaebi": {
-      "version": "2026.12.14.1",
+      "version": "2026.12.14.2",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.1/_delta_dokkaebi.zip",
-      "sha256": "43f8689bbb9b82131ae95100eb328da163bf9a0e6c0a568371cda9bc3e6eea64",
-      "notes": "전투력 - 추천 사냥터 창 값은 confirmed(다른 출처와 맞을 때)만 상한/거절·칼 아이콘 빼고 읽기·쉼표를 숫자로 읽은 일곱 자리 버림·진척기록도 note_power로 거름 - 로컬 실측(power_of('2721358')=None, ('272,358')=272358, pick(272358)='음산한 폐광 1')"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.14.2/_delta_dokkaebi.zip",
+      "sha256": "ddbb19e947a716016045a288b77297bb20ba73032420b99cf7bdae933ee7f025",
+      "notes": "보물찾기 자동 진행(한 번 실행: 남은 보물상자 걸어서 모두 열고 완료 보상) - treasure·mapcoord 신규, 보물지점 19지역 91개, 템플릿 9개 - 로컬 실측(import·POINTS 19/91·mapcoord one/two 로드 확인)"
     }
   }
 }
