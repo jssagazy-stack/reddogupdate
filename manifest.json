@@ -98,19 +98,19 @@
       "sha256": "a642216a204f79cf264e03c456a99de160e534146a52a915f2f632832e36670a",
       "notes": "한 번 실행을 모드 라디오에서 빼고 [▶ 한 번 실행] 단추로(끝나면 고른 모드로 이어 돎), 한 번 실행 중엔 업데이트 미룸, 재시작 뒤 자동성장보다 resume.json 먼저 - 로컬 실측(import·leave_once->grow_farm·GUI 라디오3+단추 확인)"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.15.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.15.1/_delta_REDDOG_chaejip.zip",
-      "sha256": "77023574bd197e7200c31a5a333c3f9113524e6dc57a7c59d110fb87ca4a9ce3",
-      "notes": "귀환할 마나가 모인 뒤에만 사냥터로 출발 / F11(마나 회복)이 안 들으면 안내하고 마을에서 대기 / 마을에서 몬스터에게 맞으면 바로 창고로 대피"
-    },
     "REDDOG_chaejip_rental": {
       "version": "2026.12.15.1",
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.15.1/_delta_REDDOG_chaejip_rental.zip",
       "sha256": "b336d8261e4662d9c166dfd9f3234d85b3d63791f384b90950f289f51d16eb44",
       "notes": "귀환할 마나가 모인 뒤에만 사냥터로 출발 / F11(마나 회복)이 안 들으면 안내하고 마을에서 대기 / 마을에서 몬스터에게 맞으면 바로 창고로 대피"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.16.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.16.1/_delta_REDDOG_chaejip.zip",
+      "sha256": "bd9c4cb980f6f70231548fbe8e86b163f4e1b813bb7910e18f9a67dd24b9eb40",
+      "notes": "게임 자동 실행 때 퍼플 창을 왼쪽 위에 정리하고 하루 한 번 뜨는 광고(소식) 창을 '오늘 하루 안보기'로 닫음 / 진단 기록에 공유기 정보 추가"
     }
   }
 }
