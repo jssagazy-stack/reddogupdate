@@ -106,11 +106,11 @@
       "notes": "게임 자동 실행 때 퍼플 창을 왼쪽 위에 정리하고 하루 한 번 뜨는 광고(소식) 창을 '오늘 하루 안보기'로 닫음 / 진단 기록에 공유기 정보 추가"
     },
     "dokkaebi": {
-      "version": "2026.12.16.2",
+      "version": "2026.12.16.3",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.16.2/_delta_dokkaebi.zip",
-      "sha256": "5de89bf928bad796b9f90c548661216ced99928893681865cce3c9864ac07403",
-      "notes": "배포 파일 정리(설명문 제거·안 쓰는 모듈 제외, 동작 변화 없음)"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.16.3/_delta_dokkaebi.zip",
+      "sha256": "6764d587065e8f59fd1a45ce1eb82781f4c8f6fcb72d28894869511e6c8b2720",
+      "notes": "게임 12-16 업데이트 대응 - 추천 사냥터가 '이면 사냥터'(메뉴 [사냥터] 단계 입장·빈 곳 찾기·이동 전 나가기)로 바뀐 것, 이면 안을 비경으로 읽던 것 수정, 템플릿 5개 추가 - 로컬 실측(pick_stage/is_hunt/in_hunt/템플릿 확인)"
     }
   }
 }
