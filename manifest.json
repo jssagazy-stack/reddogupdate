@@ -106,11 +106,11 @@
       "notes": "게임 자동 실행 때 퍼플 창을 왼쪽 위에 정리하고 하루 한 번 뜨는 광고(소식) 창을 '오늘 하루 안보기'로 닫음 / 진단 기록에 공유기 정보 추가"
     },
     "dokkaebi": {
-      "version": "2026.12.16.1",
+      "version": "2026.12.16.2",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.16.1/_delta_dokkaebi.zip",
-      "sha256": "9010995bded8be4de964dbe574e15f6b4897796dc6d2f97275b96b4de85e0886",
-      "notes": "꺼짐 원인 진단용 기록 추가: 프로그램이 오류로 꺼지면 logs\\crash_trace.txt 에 마지막 위치를 남김(동작 변화 없음)"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.16.2/_delta_dokkaebi.zip",
+      "sha256": "5de89bf928bad796b9f90c548661216ced99928893681865cce3c9864ac07403",
+      "notes": "배포 파일 정리(설명문 제거·안 쓰는 모듈 제외, 동작 변화 없음)"
     }
   }
 }
