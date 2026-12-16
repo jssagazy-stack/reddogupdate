@@ -106,11 +106,11 @@
       "notes": "게임 자동 실행 때 퍼플 창을 왼쪽 위에 정리하고 하루 한 번 뜨는 광고(소식) 창을 '오늘 하루 안보기'로 닫음 / 진단 기록에 공유기 정보 추가"
     },
     "dokkaebi": {
-      "version": "2026.12.16.3",
+      "version": "2026.12.16.4",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.16.3/_delta_dokkaebi.zip",
-      "sha256": "6764d587065e8f59fd1a45ce1eb82781f4c8f6fcb72d28894869511e6c8b2720",
-      "notes": "게임 12-16 업데이트 대응 - 추천 사냥터가 '이면 사냥터'(메뉴 [사냥터] 단계 입장·빈 곳 찾기·이동 전 나가기)로 바뀐 것, 이면 안을 비경으로 읽던 것 수정, 템플릿 5개 추가 - 로컬 실측(pick_stage/is_hunt/in_hunt/템플릿 확인)"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.16.4/_delta_dokkaebi.zip",
+      "sha256": "58441833f1206a9a74589e286716f9b1d2d74e630cb3b18c7b91ee0690e026ad",
+      "notes": "메뉴 셋째 줄(플래너·도사 수행록)은 메뉴 내려 한 번 더 찾기, 이면 사냥터 안에서 메뉴 창(보스토벌 등) 안 열리면 나와서 다시 열기 - 로컬 실측"
     }
   }
 }
