@@ -91,13 +91,6 @@
       "sha256": "5f5ab99b119038732e91f101cbabcebf1c147bf2b0d762e9f6be76493371cf2f",
       "notes": "이면 단계 글자 오독으로 2분마다 재입장하던 것(hunting.in_stage 맨 앞 숫자 2·3배, 못 읽으면 맞다고 봄), 설정 맞춤 위아래 스크롤 반복 멈춤(gamesettings _top/_same), 일일 임무 '할 임무 없음' 5->30->60분, 비멤버십은 빈 곳 찾기 안 누르고 걸어서 찾기 - 로컬 실측(in_stage 23/24단계 True, _mission_rest 5/30/60)"
     },
-    "REDDOG_chaejip_rental": {
-      "version": "2026.12.18.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.18.1/_delta_REDDOG_chaejip_rental.zip",
-      "sha256": "61dc81752417543abb943d5b46c77f7bd81a6f0ae0a074b3d94bfa6b05c47758",
-      "notes": "이용 시간 만료 시 자동 재접속 멈춤 / 무인 PC 시작 실패 시 재시도 후 클라 종료와 화면 경고창 / 끊김 팝업을 사망으로 잘못 보내던 진단 수정 / 진단 화면 용량 축소"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.18.2",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.18.3/_delta_sellerbot.zip",
       "sha256": "98948e72b454df20b6ba2c322e157f79dd3e62e0933d3e1f9405d51cd5b9a00d",
       "notes": "이전 업데이트에서 빠진 파일 추가 — 켜자마자 꺼지던 문제 수정 / 이용 시간 만료·시작 실패 시 화면 경고창"
+    },
+    "REDDOG_chaejip_rental": {
+      "version": "2026.12.18.2",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.18.2/_delta_REDDOG_chaejip_rental.zip",
+      "sha256": "9a76614aa8d4f2a432f60839c4b8babdd7b91117a62ba4890cc3923a2b82e460",
+      "notes": "이전 업데이트(12.18.1)에서 빠진 파일 추가 — 켜자마자 꺼지던 문제 수정 / 이용 시간 만료·시작 실패 시 화면 경고창"
     }
   }
 }
