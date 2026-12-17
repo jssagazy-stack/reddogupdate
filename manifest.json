@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "sellerbot": {
-      "version": "2026.12.18.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.18.1/_delta_sellerbot.zip",
-      "sha256": "75f12ece7e11a4d9d455613023db4f99cc92b730e0bf3a5f9f90d87cf96be25c",
-      "notes": "판매 품목에 엘븐와퍼 추가(기본 꺼짐), 소환석 판매 항목 정리, 접속·재접속 안정화"
-    },
     "dokkaebi": {
       "version": "2026.12.18.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.18.1/_delta_REDDOG_chaejip_rental.zip",
       "sha256": "61dc81752417543abb943d5b46c77f7bd81a6f0ae0a074b3d94bfa6b05c47758",
       "notes": "이용 시간 만료 시 자동 재접속 멈춤 / 무인 PC 시작 실패 시 재시도 후 클라 종료와 화면 경고창 / 끊김 팝업을 사망으로 잘못 보내던 진단 수정 / 진단 화면 용량 축소"
+    },
+    "sellerbot": {
+      "version": "2026.12.18.2",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.18.2/_delta_sellerbot.zip",
+      "sha256": "bbd0eb402818cf5f35e1c85640a46f9789b9408a4bc36da58f4342465d7731e4",
+      "notes": "무인 PC 시작 실패 시 재시도 후 클라 종료와 화면 경고창 / 이용 시간 만료 화면 경고창"
     }
   }
 }
