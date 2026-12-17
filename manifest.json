@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.16.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.16.1/_delta_REDDOG_chaejip.zip",
-      "sha256": "bd9c4cb980f6f70231548fbe8e86b163f4e1b813bb7910e18f9a67dd24b9eb40",
-      "notes": "게임 자동 실행 때 퍼플 창을 왼쪽 위에 정리하고 하루 한 번 뜨는 광고(소식) 창을 '오늘 하루 안보기'로 닫음 / 진단 기록에 공유기 정보 추가"
-    },
     "REDDOG_chaejip_rental": {
       "version": "2026.12.16.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.18.1/_delta_dokkaebi.zip",
       "sha256": "5f5ab99b119038732e91f101cbabcebf1c147bf2b0d762e9f6be76493371cf2f",
       "notes": "이면 단계 글자 오독으로 2분마다 재입장하던 것(hunting.in_stage 맨 앞 숫자 2·3배, 못 읽으면 맞다고 봄), 설정 맞춤 위아래 스크롤 반복 멈춤(gamesettings _top/_same), 일일 임무 '할 임무 없음' 5->30->60분, 비멤버십은 빈 곳 찾기 안 누르고 걸어서 찾기 - 로컬 실측(in_stage 23/24단계 True, _mission_rest 5/30/60)"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.18.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.18.1/_delta_REDDOG_chaejip.zip",
+      "sha256": "1a1c72e65e2c6a5451218eb2af21e90b40c3c82a4ef127b53a086e8ef78d5958",
+      "notes": "이용 시간 만료 시 자동 재접속 멈춤 / 무인 PC 시작 실패 시 재시도 후 클라 종료와 화면 경고창 / 끊김 팝업을 사망으로 잘못 보내던 진단 수정 / 진단 화면 용량 축소"
     }
   }
 }
