@@ -106,11 +106,11 @@
       "notes": "게임 자동 실행 때 퍼플 창을 왼쪽 위에 정리하고 하루 한 번 뜨는 광고(소식) 창을 '오늘 하루 안보기'로 닫음 / 진단 기록에 공유기 정보 추가"
     },
     "dokkaebi": {
-      "version": "2026.12.17.2",
+      "version": "2026.12.17.3",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.17.2/_delta_dokkaebi.zip",
-      "sha256": "06af606e7e2506cbe16d9a45f83264e3743fbd2bf84782508e8588a5820a645a",
-      "notes": "거래소 장비 등록 - 금액 줄 [−] 단추를 '-'로 먼저 읽어 넣은 금액을 None으로 보고 안 올리던 것(숫자 앞 기호 건너뜀 _num_after), 1,800을 1.800으로 읽던 것 천 단위로 비교 - 로컬 실측"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.17.3/_delta_dokkaebi.zip",
+      "sha256": "f8d1e4493d9840ed366cbfc2ea4c99a6fe9f2b2614b51c59e417d1a0aa808ddb",
+      "notes": "자동 성장 단 봉인해제는 정기단 1000개 이상(MIN_JEONGGI, 숫자덩어리 ≥4)일 때만·모자라면 닫고 2시간 안 엶, 단각 교환은 방금 깼을 때만(unseal_all min_jeonggi), 한 번 실행은 그대로, GUI 엔진 돎/멈춤/창 켜짐 로그 - 로컬 실측(정기단 15개서 안 깸)"
     }
   }
 }
