@@ -98,19 +98,19 @@
       "sha256": "2bc45f8f7fb55b3f52b576700539445426c7604fb11e14451827ba7db1e8e436",
       "notes": "게임 자동 실행 때 퍼플 창을 왼쪽 위에 정리하고 하루 한 번 뜨는 광고(소식) 창을 '오늘 하루 안보기'로 닫음 / 진단 기록에 공유기 정보 추가"
     },
-    "sellerbot": {
-      "version": "2026.12.16.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.16.1/_delta_sellerbot.zip",
-      "sha256": "eeedc6d4f53deac47441134ee25d403878b16bebdb42f6b01a33c901cd458b82",
-      "notes": "게임 자동 실행 때 퍼플 창을 왼쪽 위에 정리하고 하루 한 번 뜨는 광고(소식) 창을 '오늘 하루 안보기'로 닫음 / 진단 기록에 공유기 정보 추가"
-    },
     "dokkaebi": {
       "version": "2026.12.17.6",
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.17.6/_delta_dokkaebi.zip",
       "sha256": "f833d44bf6761884b3e0e7b8c9cb0dc09ee9a2a0f69a00bda93c885135f2a2af",
       "notes": "비경에도 생긴 [빈 곳 찾기] 때문에 screens.in_hunt가 비경을 이면으로 읽어 들어가자마자 나오던 것 - in_hunt=빈곳찾기+'나가기' 글자(비경은 '남은 시간'이라 0.70<0.85), has_empty_spot 신설, 비경 _stay 시작에 빈곳찾기->AUTO, roam/hunting 빈곳찾기 비경에서도, 템플릿 추가 - 로컬 실측(화면판정)"
+    },
+    "sellerbot": {
+      "version": "2026.12.18.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.18.1/_delta_sellerbot.zip",
+      "sha256": "75f12ece7e11a4d9d455613023db4f99cc92b730e0bf3a5f9f90d87cf96be25c",
+      "notes": "판매 품목에 엘븐와퍼 추가(기본 꺼짐), 소환석 판매 항목 정리, 접속·재접속 안정화"
     }
   }
 }
