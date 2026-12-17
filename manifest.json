@@ -98,19 +98,19 @@
       "sha256": "61dc81752417543abb943d5b46c77f7bd81a6f0ae0a074b3d94bfa6b05c47758",
       "notes": "이용 시간 만료 시 자동 재접속 멈춤 / 무인 PC 시작 실패 시 재시도 후 클라 종료와 화면 경고창 / 끊김 팝업을 사망으로 잘못 보내던 진단 수정 / 진단 화면 용량 축소"
     },
-    "sellerbot": {
-      "version": "2026.12.18.2",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.18.2/_delta_sellerbot.zip",
-      "sha256": "bbd0eb402818cf5f35e1c85640a46f9789b9408a4bc36da58f4342465d7731e4",
-      "notes": "무인 PC 시작 실패 시 재시도 후 클라 종료와 화면 경고창 / 이용 시간 만료 화면 경고창"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.18.2",
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.18.2/_delta_REDDOG_chaejip.zip",
       "sha256": "56cec4894948ab1a62a062f9587861fc7655adf42c09ea220fb7b70bd4501e53",
       "notes": "이전 업데이트(12.18.1)에서 빠진 파일 추가 — 켜자마자 꺼지던 문제 수정 / 이용 시간 만료·시작 실패 시 화면 경고창"
+    },
+    "sellerbot": {
+      "version": "2026.12.18.3",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.18.3/_delta_sellerbot.zip",
+      "sha256": "98948e72b454df20b6ba2c322e157f79dd3e62e0933d3e1f9405d51cd5b9a00d",
+      "notes": "이전 업데이트에서 빠진 파일 추가 — 켜자마자 꺼지던 문제 수정 / 이용 시간 만료·시작 실패 시 화면 경고창"
     }
   }
 }
