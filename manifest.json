@@ -106,11 +106,11 @@
       "notes": "게임 자동 실행 때 퍼플 창을 왼쪽 위에 정리하고 하루 한 번 뜨는 광고(소식) 창을 '오늘 하루 안보기'로 닫음 / 진단 기록에 공유기 정보 추가"
     },
     "dokkaebi": {
-      "version": "2026.12.17.1",
+      "version": "2026.12.17.2",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.17.1/_delta_dokkaebi.zip",
-      "sha256": "3effc255fdbbd17d8d6dab894b07dd98322ee69df678043ec68595da76e5083d",
-      "notes": "잡화 상점을 메뉴 저잣거리 › [잡화 상점]으로 그 자리에서 열기(타바로 안 감·이면 안에서도)·안 되면 원격→타바로 복분이, 물약·주간구매 전 이면 나가기 제거(타바로 갈 때만), 금전/도술 상점 그대로, menu_shop 템플릿 - 로컬 실측"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.17.2/_delta_dokkaebi.zip",
+      "sha256": "06af606e7e2506cbe16d9a45f83264e3743fbd2bf84782508e8588a5820a645a",
+      "notes": "거래소 장비 등록 - 금액 줄 [−] 단추를 '-'로 먼저 읽어 넣은 금액을 None으로 보고 안 올리던 것(숫자 앞 기호 건너뜀 _num_after), 1,800을 1.800으로 읽던 것 천 단위로 비교 - 로컬 실측"
     }
   }
 }
