@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "dokkaebi": {
-      "version": "2026.12.18.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.18.1/_delta_dokkaebi.zip",
-      "sha256": "5f5ab99b119038732e91f101cbabcebf1c147bf2b0d762e9f6be76493371cf2f",
-      "notes": "이면 단계 글자 오독으로 2분마다 재입장하던 것(hunting.in_stage 맨 앞 숫자 2·3배, 못 읽으면 맞다고 봄), 설정 맞춤 위아래 스크롤 반복 멈춤(gamesettings _top/_same), 일일 임무 '할 임무 없음' 5->30->60분, 비멤버십은 빈 곳 찾기 안 누르고 걸어서 찾기 - 로컬 실측(in_stage 23/24단계 True, _mission_rest 5/30/60)"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.18.3",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip_rental-2026.12.18.3/_delta_REDDOG_chaejip_rental.zip",
       "sha256": "367e3aa9319a5eeff83d284b02098f35a698cf504e1ec7b6cd9dafee20fb4a24",
       "notes": "게임이 켜지지 않거나 이용권이 만료되면 바로가기 재실행을 멈추고 화면 경고창 표시(해결 뒤 시작 버튼) / 그 상태는 다시 켜도 유지"
+    },
+    "dokkaebi": {
+      "version": "2026.12.18.2",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.18.2/_delta_dokkaebi.zip",
+      "sha256": "f896b940ff89daf913fcf52a8e6b1d6ad755c40a8e1ce193839e011458eb3817",
+      "notes": "20분마다 비경 확인하러 이면을 나왔다 다시 들어가던 것 - GameOps bigyeong 감싸기(out) 뺌, 기록 확인 뒤 실제로 비경 창 여는 run_one 직전에만 hunting.leave - 로컬 실측(실게임 미확인)"
     }
   }
 }
