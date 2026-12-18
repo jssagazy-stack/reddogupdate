@@ -106,11 +106,11 @@
       "notes": "공용 시작 절차 개선(무인 PC 사람 확인 경고창)"
     },
     "dokkaebi": {
-      "version": "2026.12.18.7",
+      "version": "2026.12.19.1",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.18.7/_delta_dokkaebi.zip",
-      "sha256": "3df9fbf0bf2c470b5d5f9f6dae1b37f45006bbeb866cf0c0c840d491d4f5f394",
-      "notes": "신기 쟁탈전 입장 순서·재시도 - 아이콘 뜰 때만 던전서 나와 입장, 아이콘 없음/입장 실패 시 60초 뒤 재시도(sinki_retry_at, SINKI_RETRY_S=60), OPEN_BTN roi 넓힘(85,0,250,75), 10분 전(LEAD_S)부터 - 로컬 실측"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.19.1/_delta_dokkaebi.zip",
+      "sha256": "3aee0121050c1464c49e2ce1f504290f6a2827369154e25692e26f6954de4b02",
+      "notes": "12-19 게임 업뎃으로 일일 비경 목록 맨 위 이벤트 줄이 끼어 고정좌표 밀림(강화->이벤트, 엽전 6-10->1-5) 엉뚱한 비경 입장하던 것 - 줄 글자로 찾게 수정(긴급), 이벤트 비경 1시간·30만 이상·AUTO만, 클릭 전수조사 1차(나가기·설정·문파·협력수련·분신해제 방지), 일일임무 사망 오기록·신기 모드 체크, ui.py 신규·템플릿 4개 - 로컬 실측"
     }
   }
 }
