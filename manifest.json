@@ -106,11 +106,11 @@
       "notes": "공용 시작 절차 개선(무인 PC 사람 확인 경고창)"
     },
     "dokkaebi": {
-      "version": "2026.12.18.6",
+      "version": "2026.12.18.7",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.18.6/_delta_dokkaebi.zip",
-      "sha256": "f359e7177140848ef6e065ef4dd31ffc95fb94c2d5886a64782f576c3a7b2a0f",
-      "notes": "신기 쟁탈전 자동 참여(sinki 신규, 기본 켬) - 금 19:59~20:18 미니맵 1시 단추→이면/비경이면 먼저 나옴→[전장 입장]→확인→거점 AUTO·죽으면 부활→결과 창 뒤 자동 퇴장, 필드보스 다음·낙화 앞 블록, 템플릿 6개 - 로컬 실측"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.18.7/_delta_dokkaebi.zip",
+      "sha256": "3df9fbf0bf2c470b5d5f9f6dae1b37f45006bbeb866cf0c0c840d491d4f5f394",
+      "notes": "신기 쟁탈전 입장 순서·재시도 - 아이콘 뜰 때만 던전서 나와 입장, 아이콘 없음/입장 실패 시 60초 뒤 재시도(sinki_retry_at, SINKI_RETRY_S=60), OPEN_BTN roi 넓힘(85,0,250,75), 10분 전(LEAD_S)부터 - 로컬 실측"
     }
   }
 }
