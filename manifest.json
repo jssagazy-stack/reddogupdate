@@ -106,11 +106,11 @@
       "notes": "공용 시작 절차 개선(무인 PC 사람 확인 경고창)"
     },
     "dokkaebi": {
-      "version": "2026.12.18.4",
+      "version": "2026.12.18.5",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.18.4/_delta_dokkaebi.zip",
-      "sha256": "64d446df8c56ac57c8852e185c76d1e6e3e40584be90f0659072287f4742f7cc",
-      "notes": "비멤버십 사냥 자리 찾기(roam.goto_free_spot/map_spots/map_me 지도 주황원·노란다이아, 끝까지 축소), 자리 다 차면 한 단계 아래·30분 뒤 재확인(_crowd), [빈 곳 찾기]는 멤버십 기록 안 씀, 자율 수행 범위 10m, 이면 목록을 미니맵 2시 단추로(_open_list), 옆 창 X 닫기, 퇴장 확인 창 오판 수정 - 로컬 실측(비경·실 비멤버십 미확인)"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.18.5/_delta_dokkaebi.zip",
+      "sha256": "2462d4f1af4d8de5e1d5f75d0018c87decb554cfc82607eeb081988e85fa5324",
+      "notes": "이면 안에서 바로 비경 입장(비경 창 열기 전 hunting.leave 뺌, 창 안 열리면 routines._open_menu_icon이 나와서 다시 엶) - 로컬 실측(이면 44단계서 엽전 일일 비경 7단계 13초 입장)"
     }
   }
 }
