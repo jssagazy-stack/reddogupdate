@@ -106,11 +106,11 @@
       "notes": "공용 시작 절차 개선(무인 PC 사람 확인 경고창)"
     },
     "dokkaebi": {
-      "version": "2026.12.18.5",
+      "version": "2026.12.18.6",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.18.5/_delta_dokkaebi.zip",
-      "sha256": "2462d4f1af4d8de5e1d5f75d0018c87decb554cfc82607eeb081988e85fa5324",
-      "notes": "이면 안에서 바로 비경 입장(비경 창 열기 전 hunting.leave 뺌, 창 안 열리면 routines._open_menu_icon이 나와서 다시 엶) - 로컬 실측(이면 44단계서 엽전 일일 비경 7단계 13초 입장)"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.18.6/_delta_dokkaebi.zip",
+      "sha256": "f359e7177140848ef6e065ef4dd31ffc95fb94c2d5886a64782f576c3a7b2a0f",
+      "notes": "신기 쟁탈전 자동 참여(sinki 신규, 기본 켬) - 금 19:59~20:18 미니맵 1시 단추→이면/비경이면 먼저 나옴→[전장 입장]→확인→거점 AUTO·죽으면 부활→결과 창 뒤 자동 퇴장, 필드보스 다음·낙화 앞 블록, 템플릿 6개 - 로컬 실측"
     }
   }
 }
