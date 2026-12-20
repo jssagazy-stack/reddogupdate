@@ -84,13 +84,6 @@
       "sha256": "65f374c1d9744a79e4c361b393113321de01f38987b1f5e4d01f44f79b235686",
       "notes": "시작 게임설정 수정: 설정창 글자 위치가 바뀌어 HP바 상태를 못 알아보고 잘못 눌러 놓던 것 - 위치 여유·3상태 판정, 판정 불가면 클릭 안 함 / 클라 종료 자가회복 재접속 시각을 PC별로 분산"
     },
-    "dokkaebi": {
-      "version": "2026.12.19.4",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.19.4/_delta_dokkaebi.zip",
-      "sha256": "816c8cc9f900418292140461670c31ed3c2eba1d9e1ff14c0095d742f91a5c7d",
-      "notes": "전투력 숫자 그림 '못 읽음' 줄이기 - digits.py PW_DIGIT_SV 숫자 색 기준 강화·glyph_read 쉼표 규칙 완화·hud_power_glyph 숫자 마스크 분리, pw_ 대표모양 다시 뜸(64개, pw_label 포함, 옛 pw_5_5/9_5 교체 삭제), 확인됨 33%->64% - 로컬 실측(digit 누락 0)"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.20.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.20.1/_delta_sellerbot.zip",
       "sha256": "aa378a5566cb445403275b75678e671c8bd374918df71221bb4e51d68fc8b199",
       "notes": "봇이 스스로 멈추면 게임을 끄고 화면 경고창(사람 확인) / 사냥 중 창고 두루마리가 떨어져도 경고창 / 퍼플 상태(점검·업데이트·로그인 풀림·이용권 만료) 판정과 재접속 분산 / 두루마리 없으면 부가아이템 창고에서 받기(옵션)"
+    },
+    "dokkaebi": {
+      "version": "2026.12.20.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.20.1/_delta_dokkaebi.zip",
+      "sha256": "25b284ad12d8864a5c695aa862c8f71c96d782b0afee4391975f6b418d9eb885",
+      "notes": "자정 뒤 원격 log.txt 빠짐 수정(로그 날짜별 파일로 옮겨 씀), 실제 전투력 하락 따라감(도술 덱), 로그 소음 정리, 미혹의 정원 자동 참여(mihok 신규·기본 켬, 12.19.5 합본), 템플릿 3개(마스크 포함) - 로컬 실측(전 모듈 import·mihok 기본 켬·템플릿 누락 0)"
     }
   }
 }
