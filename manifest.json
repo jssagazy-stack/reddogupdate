@@ -106,11 +106,11 @@
       "notes": "사냥터 안 이동을 지도를 보며 걷는 순찰로 변경(지점·원 돌기, 채집 뒤 경로 복귀) · 마을에서 나오는 방법 옵션(기본 텔포) · 집 안에 들어가면 빠져나옴 · 창고에 맡긴 수량 기록 · 헤이스트 만료 오판 줄임"
     },
     "dokkaebi": {
-      "version": "2026.12.22.2",
+      "version": "2026.12.23.1",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.22.2/_delta_dokkaebi.zip",
-      "sha256": "305d4c2c698102456eca4e25bc2fdb2ff9a7446915205dbe6dbd02cd550acb2c",
-      "notes": "절전 중 사망하면 깨워서 부활 · 파밍 사냥은 절전 유지 · 절전인데 마을이면 사냥터로 복귀 · 부활/나가기 단추 그림"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.23.1/_delta_dokkaebi.zip",
+      "sha256": "dbb57bb154328709427aa8923025ceac582efe66423fab2bddcfc798043eb105",
+      "notes": "필드 보스: 걷다가 전투력 부족으로 포기하던 것 고침 · 절전 해제를 1~3시간 랜덤 한 번으로 통합(비멤버십 거래소 10분 확인 포함)"
     }
   }
 }
