@@ -91,13 +91,6 @@
       "sha256": "aa378a5566cb445403275b75678e671c8bd374918df71221bb4e51d68fc8b199",
       "notes": "봇이 스스로 멈추면 게임을 끄고 화면 경고창(사람 확인) / 사냥 중 창고 두루마리가 떨어져도 경고창 / 퍼플 상태(점검·업데이트·로그인 풀림·이용권 만료) 판정과 재접속 분산 / 두루마리 없으면 부가아이템 창고에서 받기(옵션)"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.21.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.21.1/_delta_REDDOG_chaejip.zip",
-      "sha256": "477cc6d29f6bf641df03a5698fb5ead4ed5834942b6debd2c977c048c861d72b",
-      "notes": "귀환(F8)을 0.3초 간격 6번 연타(순간이동 직후 쿨타임으로 F8 이 안 나가던 것) / 위험 지역 즉시 귀환에 망자의 부두 추가"
-    },
     "REDDOG_chaejip_rental": {
       "version": "2026.12.21.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.22.1/_delta_dokkaebi.zip",
       "sha256": "49b04888f31f1b407e400390ae2f1359c0bbd2160f1ee0e8452528ced3db1337",
       "notes": "영기 수련: 창이 어디서 열리든 오른쪽 끝·왼쪽 끝까지 한 쪽씩 다 봄 · 건너뛴 칸 기억 · 완료 받은 뒤 창을 다시 열어 찾기"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.22.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.22.1/_delta_REDDOG_chaejip.zip",
+      "sha256": "bdd22821d29891e690cc02ce30786c66dc0ed34e04f7e905154488ebb938e91a",
+      "notes": "사냥터 안 이동을 지도를 보며 걷는 순찰로 변경(지점·원 돌기, 채집 뒤 경로 복귀) · 마을에서 나오는 방법 옵션(기본 텔포) · 집 안에 들어가면 빠져나옴 · 창고에 맡긴 수량 기록 · 헤이스트 만료 오판 줄임"
     }
   }
 }
