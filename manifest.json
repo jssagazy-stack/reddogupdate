@@ -106,11 +106,11 @@
       "notes": "사냥터 안 이동을 지도를 보며 걷는 순찰로 변경(지점·원 돌기, 채집 뒤 경로 복귀) · 마을에서 나오는 방법 옵션(기본 텔포) · 집 안에 들어가면 빠져나옴 · 창고에 맡긴 수량 기록 · 헤이스트 만료 오판 줄임"
     },
     "dokkaebi": {
-      "version": "2026.12.25.1",
+      "version": "2026.12.25.2",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.25.1/_delta_dokkaebi.zip",
-      "sha256": "d984349a8df14fc04ecaad4a628fed72b72d24ec1071e510b1e745df3b15c4b1",
-      "notes": "거래소: 도안·가호 조각·도술 조각 탭도 기존 규칙대로 올림(도술 조각 총액 100원부터·장착 중 제외) · 가방 10줄까지 · 설정 이름 조각 팔기"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.25.2/_delta_dokkaebi.zip",
+      "sha256": "25ec4a5644e433c6dd4cfad79bf22938d29ed16f1d7b8d1c5ef50f978f8f013e",
+      "notes": "구매 상점 모음(상점 창에서 그림 보고 품목·수량 고르기) · 흑전·연단·성탄 주화 상점 추가(기본 꺼짐) · 현황판·콘텐츠 칸 아이콘"
     }
   }
 }
