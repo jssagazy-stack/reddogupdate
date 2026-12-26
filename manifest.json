@@ -106,11 +106,11 @@
       "notes": "사냥터 안 이동을 지도를 보며 걷는 순찰로 변경(지점·원 돌기, 채집 뒤 경로 복귀) · 마을에서 나오는 방법 옵션(기본 텔포) · 집 안에 들어가면 빠져나옴 · 창고에 맡긴 수량 기록 · 헤이스트 만료 오판 줄임"
     },
     "dokkaebi": {
-      "version": "2026.12.26.1",
+      "version": "2026.12.26.2",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.26.1/_delta_dokkaebi.zip",
-      "sha256": "6c34252f1bd1ab1c204ec106ff31dd248c1df5ff22e0300bf2ac96c5072496fd",
-      "notes": "신기 쟁탈전 결과 창에 갇혀 멈추던 것 고침: 확인 단추로 닫음 · 전장 입장 확인 창이 안 뜨면 화면 저장"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.26.2/_delta_dokkaebi.zip",
+      "sha256": "12bae6e3a6add405a68070c2c7f576b20a79684b62861460072ad3f04b675417",
+      "notes": "영기 수련: 내기를 다 하면 외기 수련을 왼쪽부터 · 이면 절전 중에도 수련이 끝나면 깨어 다음 칸"
     }
   }
 }
