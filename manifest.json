@@ -91,13 +91,6 @@
       "sha256": "2710855a532881b0b9451c6de53bb318f56877a04511557a932e040ddbb95de9",
       "notes": "귀환(F8)을 0.3초 간격 6번 연타(순간이동 직후 쿨타임으로 F8 이 안 나가던 것) / 위험 지역 즉시 귀환에 망자의 부두 추가"
     },
-    "dokkaebi": {
-      "version": "2026.12.27.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.27.1/_delta_dokkaebi.zip",
-      "sha256": "42156e7aef73f7fb25f76c70272f787a10940f36f3ddf446a1b1b2cd988d8845",
-      "notes": "필드 보스: 걷는 중에 21시가 되어도 축지술을 안 쓰던 것 수정(축지술을 쓸 때는 세계지도가 뜰 때까지 먼저 기다림)"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.29.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.29.1/_delta_sellerbot.zip",
       "sha256": "e8bb84ef7d82e8067ba3182e36343c26c9d1ef92c363de5b997708c20a3c718c",
       "notes": "점검·로그인 상태 확인 뒤 접속, 인벤·부가아이템 두루마리 F10 채우기(옵션)"
+    },
+    "dokkaebi": {
+      "version": "2026.12.29.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.29.1/_delta_dokkaebi.zip",
+      "sha256": "d8e1abb99130d07bf3e275f8346e0097b9ef975da6c6f815d7bd3e26e400329c",
+      "notes": "이면 입장 버튼 인식 보강: 마을 눈 덮인 배경에서 버튼을 못 알아보고 서 있던 문제 수정"
     }
   }
 }
