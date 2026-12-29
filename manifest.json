@@ -98,19 +98,19 @@
       "sha256": "2710855a532881b0b9451c6de53bb318f56877a04511557a932e040ddbb95de9",
       "notes": "귀환(F8)을 0.3초 간격 6번 연타(순간이동 직후 쿨타임으로 F8 이 안 나가던 것) / 위험 지역 즉시 귀환에 망자의 부두 추가"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.22.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.22.1/_delta_REDDOG_chaejip.zip",
-      "sha256": "bdd22821d29891e690cc02ce30786c66dc0ed34e04f7e905154488ebb938e91a",
-      "notes": "사냥터 안 이동을 지도를 보며 걷는 순찰로 변경(지점·원 돌기, 채집 뒤 경로 복귀) · 마을에서 나오는 방법 옵션(기본 텔포) · 집 안에 들어가면 빠져나옴 · 창고에 맡긴 수량 기록 · 헤이스트 만료 오판 줄임"
-    },
     "dokkaebi": {
       "version": "2026.12.27.1",
       "type": "delta",
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.27.1/_delta_dokkaebi.zip",
       "sha256": "42156e7aef73f7fb25f76c70272f787a10940f36f3ddf446a1b1b2cd988d8845",
       "notes": "필드 보스: 걷는 중에 21시가 되어도 축지술을 안 쓰던 것 수정(축지술을 쓸 때는 세계지도가 뜰 때까지 먼저 기다림)"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.29.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.29.1/_delta_REDDOG_chaejip.zip",
+      "sha256": "1efae28de2ccb1a7a2f36074204e910f6b0d1b67d7a0434687571ba76d37c1d5",
+      "notes": "걷기 순찰 개선, 중독·피격 때 대피, 헤이 판정 수정, 인벤 두루마리 F10 자동 넣기(옵션)"
     }
   }
 }
