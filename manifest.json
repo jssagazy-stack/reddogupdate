@@ -91,13 +91,6 @@
       "sha256": "2710855a532881b0b9451c6de53bb318f56877a04511557a932e040ddbb95de9",
       "notes": "귀환(F8)을 0.3초 간격 6번 연타(순간이동 직후 쿨타임으로 F8 이 안 나가던 것) / 위험 지역 즉시 귀환에 망자의 부두 추가"
     },
-    "REDDOG_chaejip": {
-      "version": "2026.12.29.1",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.29.1/_delta_REDDOG_chaejip.zip",
-      "sha256": "1efae28de2ccb1a7a2f36074204e910f6b0d1b67d7a0434687571ba76d37c1d5",
-      "notes": "걷기 순찰 개선, 중독·피격 때 대피, 헤이 판정 수정, 인벤 두루마리 F10 자동 넣기(옵션)"
-    },
     "sellerbot": {
       "version": "2026.12.29.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.30.2/_delta_dokkaebi.zip",
       "sha256": "b6d32dd38032f48f324989dfec8c256adb2b96ac8459f56abf5c2fcdb782cf0b",
       "notes": "게임 창이 1280x720이 아니게 떠도 접속 때 크기를 맞춰 리소스 다운로드 창 [확인]을 누르도록 수정, 첫 화면 대기 실패 때 원인 기록 추가"
+    },
+    "REDDOG_chaejip": {
+      "version": "2026.12.30.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/REDDOG_chaejip-2026.12.30.1/_delta_REDDOG_chaejip.zip",
+      "sha256": "c27040e7445ce7b10c72f2a34f2eeb2316adfb5e94693738b80cbc5b49f95050",
+      "notes": "마을 귀환을 먼저 하고 시작, 게임설정은 접속당 한 번(NPC 이름 표시·말풍선 끄기·착용 무기 벗기), 창고 가는 기준 무게 50%, 출발 체력 100%, 마을에서 체력이 줄면 바로 창고 대피, 창고지기를 못 고를 때 헛도는 것 수정, 7일 지난 로그·스크린샷 자동 삭제"
     }
   }
 }
