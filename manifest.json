@@ -106,11 +106,11 @@
       "notes": "점검·로그인 상태 확인 뒤 접속, 인벤·부가아이템 두루마리 F10 채우기(옵션)"
     },
     "dokkaebi": {
-      "version": "2026.12.29.1",
+      "version": "2026.12.30.1",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.29.1/_delta_dokkaebi.zip",
-      "sha256": "d8e1abb99130d07bf3e275f8346e0097b9ef975da6c6f815d7bd3e26e400329c",
-      "notes": "이면 입장 버튼 인식 보강: 마을 눈 덮인 배경에서 버튼을 못 알아보고 서 있던 문제 수정"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.30.1/_delta_dokkaebi.zip",
+      "sha256": "3abf9f2333cbcc1fab976b8ff16b950c3d8bcd361b241ed67a52f078d2dea081",
+      "notes": "점검으로 게임이 꺼질 때 엔진이 멈추던 문제 수정: 걸음 도중 게임 창이 사라지면 실패로 세지 않고 게임이 돌아올 때까지 기다림"
     }
   }
 }
