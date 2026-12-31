@@ -91,13 +91,6 @@
       "sha256": "2710855a532881b0b9451c6de53bb318f56877a04511557a932e040ddbb95de9",
       "notes": "귀환(F8)을 0.3초 간격 6번 연타(순간이동 직후 쿨타임으로 F8 이 안 나가던 것) / 위험 지역 즉시 귀환에 망자의 부두 추가"
     },
-    "dokkaebi": {
-      "version": "2026.12.30.2",
-      "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2026.12.30.2/_delta_dokkaebi.zip",
-      "sha256": "b6d32dd38032f48f324989dfec8c256adb2b96ac8459f56abf5c2fcdb782cf0b",
-      "notes": "게임 창이 1280x720이 아니게 떠도 접속 때 크기를 맞춰 리소스 다운로드 창 [확인]을 누르도록 수정, 첫 화면 대기 실패 때 원인 기록 추가"
-    },
     "REDDOG_chaejip": {
       "version": "2026.12.30.1",
       "type": "delta",
@@ -111,6 +104,13 @@
       "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/sellerbot-2026.12.30.1/_delta_sellerbot.zip",
       "sha256": "6e3aa4b5392b0fb414695ef280219dbe012df7dda6317c28c822186b4468cbf9",
       "notes": "시작 때 게임설정을 접속당 한 번 맞춤(NPC 이름 표시·말풍선 끄기). 상점창이 열려 있으면 건드리지 않고 다음 시작 때 다시 확인"
+    },
+    "dokkaebi": {
+      "version": "2027.01.01.1",
+      "type": "delta",
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2027.01.01.1/_delta_dokkaebi.zip",
+      "sha256": "5ae594c4ae3943fc44965154a217fe2858619d62a164f0b33e6149236ed92929",
+      "notes": "문파 분신 등록: 단추 글자('분신 등록')와 분신 현황 숫자를 못 읽어 누르지 않던 것 수정"
     }
   }
 }
