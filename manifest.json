@@ -106,11 +106,11 @@
       "notes": "시작 때 게임설정을 접속당 한 번 맞춤(NPC 이름 표시·말풍선 끄기). 상점창이 열려 있으면 건드리지 않고 다음 시작 때 다시 확인"
     },
     "dokkaebi": {
-      "version": "2027.01.01.3",
+      "version": "2027.01.02.1",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2027.01.01.3/_delta_dokkaebi.zip",
-      "sha256": "16f07266114e2138a84e02e2689db83fb256f03ddcea0c299e91e7ecedab0353",
-      "notes": "가방 창이 열린 채 AUTO 실패하던 문제 수정(도안·조각 탭 포함), 문파 [활동] 탭 글자 못 읽던 문제 수정, 필드 보스 입장 뒤 딜이 없으면 미니맵 보스 쪽으로 걷기, 게임 설정 점검 하루 한 번(알림·사운드 탭 제외), 석등·문파 실패 화면 저장"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2027.01.02.1/_delta_dokkaebi.zip",
+      "sha256": "681b606e21c7690ddb8fc1cc6f34f7c3a3921813fcf77a2c575ec5957efb245d",
+      "notes": "낙화의 전장 새벽 사냥 추가(파밍 모드 기본 켬, 콘텐츠 칸 파란 글자, 임시 오후 1~5시 시험) / 필드 보스 딜 없으면 보스 쪽으로 걷기 / 게임 설정 점검 하루 한 번(알림·사운드 제외)"
     }
   }
 }
