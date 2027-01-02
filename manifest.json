@@ -106,11 +106,11 @@
       "notes": "시작 때 게임설정을 접속당 한 번 맞춤(NPC 이름 표시·말풍선 끄기). 상점창이 열려 있으면 건드리지 않고 다음 시작 때 다시 확인"
     },
     "dokkaebi": {
-      "version": "2027.01.02.4",
+      "version": "2027.01.02.5",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2027.01.02.4/_delta_dokkaebi.zip",
-      "sha256": "b05447287f56fa831ae44545ba47d4b6742eefa7564eab4fcec7afee07309d2a",
-      "notes": "낙화의 전장 새벽 사냥 — 직접 확인한 사냥 자리로만 이동하고, 가다가 멈추면 다시 걸어가며, 20초 동안 싸울 몹이 없으면 다음 자리로 옮깁니다."
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2027.01.02.5/_delta_dokkaebi.zip",
+      "sha256": "5fc10d865481286d31776c252d6b57e3297c180a579a69e93970ce25e7ee36d3",
+      "notes": "낙화의 전장 새벽 사냥 — 몹이 멀리 있는데 제자리에 서 있던 문제를 고쳤습니다. 20초 동안 가까운 몹이 없으면 다음 사냥 자리로 옮깁니다."
     }
   }
 }
