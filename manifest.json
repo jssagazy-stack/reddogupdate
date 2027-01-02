@@ -106,11 +106,11 @@
       "notes": "시작 때 게임설정을 접속당 한 번 맞춤(NPC 이름 표시·말풍선 끄기). 상점창이 열려 있으면 건드리지 않고 다음 시작 때 다시 확인"
     },
     "dokkaebi": {
-      "version": "2027.01.02.1",
+      "version": "2027.01.02.2",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2027.01.02.1/_delta_dokkaebi.zip",
-      "sha256": "681b606e21c7690ddb8fc1cc6f34f7c3a3921813fcf77a2c575ec5957efb245d",
-      "notes": "낙화의 전장 새벽 사냥 추가(파밍 모드 기본 켬, 콘텐츠 칸 파란 글자, 임시 오후 1~5시 시험) / 필드 보스 딜 없으면 보스 쪽으로 걷기 / 게임 설정 점검 하루 한 번(알림·사운드 제외)"
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2027.01.02.2/_delta_dokkaebi.zip",
+      "sha256": "c0da7ac6928484c094a124c9419348c57fc2f50389a57387a04dfcf68d8ccb72",
+      "notes": "낙화 새벽 사냥: 들어온 직후 지도 화살표로 내 진영을 읽도록 고침(못 읽어 엉뚱한 진영으로 걷던 것), 대상 글자 판독 오류로 2분마다 재입장하던 것 수정, 오류가 나면 1시간 동안 다시 들어가지 않고 오류 화면을 올림"
     }
   }
 }
