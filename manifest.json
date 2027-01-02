@@ -106,11 +106,11 @@
       "notes": "시작 때 게임설정을 접속당 한 번 맞춤(NPC 이름 표시·말풍선 끄기). 상점창이 열려 있으면 건드리지 않고 다음 시작 때 다시 확인"
     },
     "dokkaebi": {
-      "version": "2027.01.02.3",
+      "version": "2027.01.02.4",
       "type": "delta",
-      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2027.01.02.3/_delta_dokkaebi.zip",
-      "sha256": "a73974f3b65d979b7e5bc27fea90668c16d1aee62223e946f671ca85b2937f57",
-      "notes": "낙화 새벽 사냥: 사람이 만지거나 업데이트로 다시 켜져도 전장 안이면 나가지 않고 이어서 사냥(입장료를 다시 내지 않음). 절전 화면이나 창에 덮여 멈추면 풀고 계속. 입장 로딩을 5분까지 기다림. 게임이 5분 동안 응답이 없으면 끄고 다시 켬."
+      "url": "https://github.com/jssagazy-stack/reddogupdate/releases/download/dokkaebi-2027.01.02.4/_delta_dokkaebi.zip",
+      "sha256": "b05447287f56fa831ae44545ba47d4b6742eefa7564eab4fcec7afee07309d2a",
+      "notes": "낙화의 전장 새벽 사냥 — 직접 확인한 사냥 자리로만 이동하고, 가다가 멈추면 다시 걸어가며, 20초 동안 싸울 몹이 없으면 다음 자리로 옮깁니다."
     }
   }
 }
